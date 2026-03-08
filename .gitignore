@@ -1,0 +1,32 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+
+# Go build folders
+/bin/
+/dist/
+/build/
+
+# Temporary build files
+/tmp/
+
+# Vendor (optional - usually not committed unless required)
+vendor/
+
+# IDE files
+.vscode/
+.idea/
+
+# macOS files
+.DS_Store
+
+# Air hot reload build output
+tmp/
+
+# Go workspace
+*.test
+*.prof
